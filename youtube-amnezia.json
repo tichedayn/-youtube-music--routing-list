@@ -1,0 +1,297 @@
+[
+  {
+    "hostname": "youtube.googleapis.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "yt3.ggpht.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "yt4.ggpht.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "yt3.googleusercontent.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "jnn-pa.googleapis.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "stable.dl2.discordapp.net",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "wide-youtube.l.google.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "youtube-nocookie.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "youtube-ui.l.google.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "youtube.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "youtubeembeddedplayer.googleapis.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "youtubekids.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "youtubei.googleapis.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "youtu.be",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "yt-video-upload.l.google.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "ytimg.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "ytimg.l.google.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr1---sn-5hne6nsd.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr1---sn-ntqe6nee.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr1---sn-q4fl6nzy.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr1---sn-n8v7snl7.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr1---sn-q4flrnss.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr1---sn-q4fl6ndz.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr1---sn-5hneknes.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr1---sn-5hne6nzs.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr1---sn-ntqe6n7r.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr1---sn-gvnuxaxjvh-nbje.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr2---sn-5hne6nsd.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr2---sn-ntqe6nee.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr2---sn-q4fl6nzy.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr2---sn-n8v7snl7.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr2---sn-q4flrnss.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr2---sn-q4fl6ndz.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr2---sn-5hneknes.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr2---sn-5hne6nzs.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr2---sn-ntqe6n7r.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr2---sn-gvnuxaxjvh-nbje.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr4---sn-5hne6nsd.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr4---sn-ntqe6nee.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr4---sn-q4fl6nzy.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr4---sn-n8v7snl7.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr4---sn-q4flrnss.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr4---sn-q4fl6ndz.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr4---sn-5hneknes.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr4---sn-5hne6nzs.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr4---sn-ntqe6n7r.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr4---sn-gvnuxaxjvh-nbje.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr5---sn-5hne6nsd.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr5---sn-ntqe6nee.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr5---sn-q4fl6nzy.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr5---sn-n8v7snl7.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr5---sn-q4flrnss.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr5---sn-q4fl6ndz.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr5---sn-5hneknes.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr5---sn-5hne6nzs.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr5---sn-ntqe6n7r.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "rr5---sn-gvnuxaxjvh-nbje.googlevideo.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "https://music.youtube.com/",
+    "ips": [],
+    "ip": ""
+  }
+]
