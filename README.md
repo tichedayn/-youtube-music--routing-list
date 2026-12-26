@@ -1,6 +1,10 @@
 # YouTube & Discord Routing Lists for AmneziaVPN
 
-🇬🇧 **English**
+
+
+
+
+
 
 A collection of domain and IP routing lists for YouTube, YouTube Music, and Discord, designed for use with AmneziaVPN split tunneling.
 
@@ -12,7 +16,10 @@ The lists are provided in JSON format and can be used as a starting point for co
 - YouTube
 - YouTube Music
 - Discord
+# How to activate:
 
+   <img src="guide/22.png" alt="Ftune player with lyrics view" width="100%">
+🇬🇧 **English**
 🇷🇺 **Русский**
 
 Коллекция списков доменов и IP-адресов для YouTube, YouTube Music и Discord, предназначенная для использования с раздельным туннелированием AmneziaVPN.
