@@ -1,0 +1,52 @@
+[
+  {
+    "hostname": "discord.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "discord.gg",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "discordapp.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "discordapp.net",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "discord.media",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "discordcdn.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "gateway.discord.gg",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "cdn.discordapp.com",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "media.discordapp.net",
+    "ips": [],
+    "ip": ""
+  },
+  {
+    "hostname": "images-ext-1.discordapp.net",
+    "ips": [],
+    "ip": ""
+  }
+]
